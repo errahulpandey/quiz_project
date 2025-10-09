@@ -1,0 +1,27 @@
+body {
+font-family: 'Segoe UI', sans-serif;
+padding: 0px;
+margin: 0px;
+background-color:#13c6da;
+}
+
+.card {
+box-shadow: 0 0 10px rgba(0,0,0,0.05);
+}
+
+.navbar-brand {
+font-weight: bold;
+font-size: 1.3rem;
+}
+
+.mt-4 {
+    background-color:#73C8D2;
+}
+
+.row {
+    background-color:#73C8D2;
+}
+.bg-light {
+    background-color:#dcdce9 !important;
+
+}
